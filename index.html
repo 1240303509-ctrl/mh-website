@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MH 汽车方向盘改装 | 广州专业定制</title>
+    <meta name="description" content="MH专业汽车方向盘改装，涵盖保时捷、宝马、奔驰等高端车型，提供个性化定制服务。广州地区上门安装。">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #e63946;
+            --primary-dark: #c1121f;
+            --bg-dark: #0a0a0a;
+            --bg-card: #141414;
+            --bg-card-hover: #1a1a1a;
+            --text-primary: #ffffff;
+            --text-secondary: #a0a0a0;
+            --text-muted: #666666;
+            --border: #2a2a2a;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'PingFang SC', 'Helvetica Neue', 'Microsoft YaHei', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo-icon {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-contact {
+            background: var(--primary);
+            color: white;
+            padding: 0.6rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .nav-contact:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 6rem 2rem 4rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at center top, rgba(230, 57, 70, 0.15), transparent 50%);
+            pointer-events: none;
+        }
+
+        .hero-content {
+            text-align: center;
+            max-width: 800px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(230, 57, 70, 0.2);
+            border: 1px solid var(--primary);
+            color: var(--primary);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 span {
+            background: linear-gradient(135deg, var(--primary), #ff6b6b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: all 0.3s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--text-primary);
+            border: 1px solid var(--border);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+
+        /* Stats */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            max-width: 800px;
+            margin: 4rem auto 0;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .stat-label {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 6rem 2rem;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 4rem;
+        }
+
+        .section-tag {
+            color: var(--primary);
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 2.5rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .section-desc {
+            color: var(--text-secondary);
+        }
+
+        /* Services */
+        .services {
+            background: var(--bg-card);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 2rem;
+            transition: all 0.3s;
+        }
+
+        .service-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .service-card p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        /* Cases */
+        .cases {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .cases-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+        }
+
+        .case-card {
+            background: var(--bg-card);
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--border);
+            transition: all 0.3s;
+        }
+
+        .case-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+
+        .case-image {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            background: var(--bg-dark);
+        }
+
+        .case-content {
+            padding: 1.5rem;
+        }
+
+        .case-tag {
+            display: inline-block;
+            background: rgba(230, 57, 70, 0.2);
+            color: var(--primary);
+            padding: 0.3rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .case-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .case-card p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        /* Process */
+        .process {
+            background: var(--bg-card);
+        }
+
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 768px) {
+            .process-steps {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .process-step {
+            text-align: center;
+            position: relative;
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin: 0 auto 1rem;
+        }
+
+        .process-step h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .process-step p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        /* Pricing */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .price-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2.5rem;
+            text-align: center;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .price-card.featured {
+            border-color: var(--primary);
+        }
+
+        .price-card.featured::before {
+            content: '推荐方案';
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--primary);
+            color: white;
+            padding: 0.3rem 1rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+
+        .price-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .price-name {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .price-amount {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .price-amount span {
+            font-size: 1rem;
+            font-weight: 400;
+            color: var(--text-secondary);
+        }
+
+        .price-desc {
+            color: var(--text-secondary);
+            margin: 1rem 0 1.5rem;
+        }
+
+        .price-features {
+            list-style: none;
+            text-align: left;
+            margin-bottom: 2rem;
+        }
+
+        .price-features li {
+            padding: 0.8rem 0;
+            border-bottom: 1px solid var(--border);
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .price-features li::before {
+            content: '✓';
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        /* Contact */
+        .contact {
+            background: var(--bg-card);
+        }
+
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        @media (max-width: 768px) {
+            .contact-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+        }
+
+        .contact-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info p {
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(230, 57, 70, 0.2);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+        }
+
+        .contact-text h4 {
+            font-size: 1rem;
+            margin-bottom: 0.2rem;
+        }
+
+        .contact-text p {
+            color: var(--text-secondary);
+            margin: 0;
+        }
+
+        .contact-form {
+            background: var(--bg-dark);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            color: var(--text-primary);
+            font-size: 1rem;
+            font-family: inherit;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 1rem;
+            background: var(--primary);
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .form-submit:hover {
+            background: var(--primary-dark);
+        }
+
+        /* Footer */
+        footer {
+            padding: 3rem 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+
+        footer p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        /* Mobile Menu */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--text-primary);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .nav-contact {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .stats {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+
+            section {
+                padding: 4rem 1rem;
+            }
+
+            .cases-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeIn 0.6s ease-out forwards;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">M</div>
+                <span>MH</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#services">服务项目</a></li>
+                <li><a href="#cases">案例展示</a></li>
+                <li><a href="#process">服务流程</a></li>
+                <li><a href="#pricing">报价方案</a></li>
+                <li><a href="#contact">联系我们</a></li>
+            </ul>
+            <a href="tel:15011731015" class="nav-contact">立即咨询</a>
+            <button class="mobile-menu-btn">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-badge">广州专业汽车改装</span>
+            <h1>让您的方向盘<span>与众不同</span></h1>
+            <p>MH专业汽车方向盘改装，涵盖保时捷、宝马、奔驰等高端车型，提供个性化定制服务，让您的爱车内饰焕然一新。</p>
+            <div class="hero-buttons">
+                <a href="#cases" class="btn btn-primary">查看案例</a>
+                <a href="tel:15011731015" class="btn btn-secondary">电话咨询</a>
+            </div>
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">成功案例</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">5年+</div>
+                    <div class="stat-label">行业经验</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">客户好评</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-header">
+            <div class="section-tag">Services</div>
+            <h2 class="section-title">服务项目</h2>
+            <p class="section-desc">专业方向盘改装升级，品质保障</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🎯</div>
+                <h3>原厂高配方向盘升级</h3>
+                <p>将普通方向盘升级为高配运动方向盘，支持拨片换挡、加热功能、驾驶模式切换等原厂功能。</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🎨</div>
+                <h3>个性化配色定制</h3>
+                <p>提供多种配色方案，包括波尔多红、纳帕棕、经典黑等，也可根据客户需求定制专属颜色。</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">✨</div>
+                <h3>碳纤维/ Alcantara 材质</h3>
+                <p>选用高品质碳纤维饰板和 Alcantara 翻毛皮包覆，提升握感和内饰档次。</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🔧</div>
+                <h3>功能移植与编程</h3>
+                <p>支持多功能方向盘按键功能移植、拨片阻值调整、仪表盘编码匹配等专业技术服务。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cases Section -->
+    <section id="cases">
+        <div class="section-header">
+            <div class="section-tag">Gallery</div>
+            <h2 class="section-title">案例展示</h2>
+            <p class="section-desc">真实案例，品质说话</p>
+        </div>
+        <div class="cases">
+            <div class="cases-grid">
+                <!-- 保时捷案例 -->
+                <div class="case-card">
+                    <img src="file:///C:/Users/admin/Desktop/图片/保时捷/2025_04_12_14_55_IMG_8601.PNG" alt="保时捷 Cayenne 方向盘改装" class="case-image">
+                    <div class="case-content">
+                        <span class="case-tag">保时捷</span>
+                        <h3>Cayenne 方向盘升级</h3>
+                        <p>原车四幅方向盘升级为新款GT方向盘，波尔多红配色，支持拨片换挡</p>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <img src="file:///C:/Users/admin/Desktop/图片/保时捷/2025_04_17_10_20_IMG_8627.JPG" alt="保时捷 Cayenne 改装案例" class="case-image">
+                    <div class="case-content">
+                        <span class="case-tag">保时捷</span>
+                        <h3>Cayenne 运动方向盘</h3>
+                        <p>升级带加热功能运动方向盘，提升驾驶手感与内饰运动感</p>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <img src="file:///C:/Users/admin/Desktop/图片/保时捷/2025_04_17_10_20_IMG_8629.JPG" alt="改装完成效果" class="case-image">
+                    <div class="case-content">
+                        <span class="case-tag">保时捷</span>
+                        <h3>改装前后对比</h3>
+                        <p>同款方向盘改装前后对比，质感与运动感全面提升</p>
+                    </div>
+                </div>
+                <!-- 宝马案例 -->
+                <div class="case-card">
+                    <img src="file:///C:/Users/admin/Desktop/图片/宝马CS款/2025_06_11_16_28_IMG_8945.JPG" alt="宝马方向盘改装" class="case-image">
+                    <div class="case-content">
+                        <span class="case-tag">宝马</span>
+                        <h3>宝马 M Performance 方向盘</h3>
+                        <p>升级M三色缝线方向盘，碳纤维装饰盖板，运动感十足</p>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <img src="file:///C:/Users/admin/Desktop/图片/宝马CS款/2025_06_11_17_18_IMG_8962.JPG" alt="宝马CS款改装" class="case-image">
+                    <div class="case-content">
+                        <span class="case-tag">宝马</span>
+                        <h3>宝马 CS 风格方向盘</h3>
+                        <p>Alcantara 翻毛皮包覆，M Power 元素加持，赛道风格</p>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <img src="file:///C:/Users/admin/Desktop/图片/宝马CS款/2025_06_11_17_18_IMG_8963.JPG" alt="宝马改装细节" class="case-image">
+                    <div class="case-content">
+                        <span class="case-tag">宝马</span>
+                        <h3>方向盘细节工艺</h3>
+                        <p>精细的红色缝线与碳纤维饰板，呈现赛车级品质</p>
+                    </div>
+                </div>
+                <!-- LC300 案例 -->
+                <div class="case-card">
+                    <img src="file:///C:/Users/admin/Desktop/图片/LC300/2025_04_17_10_27_IMG_8630.JPG" alt="LC300 方向盘改装" class="case-image">
+                    <div class="case-content">
+                        <span class="case-tag">丰田 LC300</span>
+                        <h3>兰德酷路泽 LC300 方向盘</h3>
+                        <p>升级高配真皮方向盘，支持拨片换挡与多功能控制</p>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <img src="file:///C:/Users/admin/Desktop/图片/LC300/2025_04_18_10_56_IMG_8651.JPG" alt="LC300 改装案例" class="case-image">
+                    <div class="case-content">
+                        <span class="case-tag">丰田 LC300</span>
+                        <h3>LC300 越野风格升级</h3>
+                        <p>兼顾豪华与越野实用，升级桃木/碳纤维混搭风格</p>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <img src="file:///C:/Users/admin/Desktop/图片/LC300/2025_06_19_14_49_IMG_9103.JPG" alt="LC300 高配版" class="case-image">
+                    <div class="case-content">
+                        <span class="case-tag">丰田 LC300</span>
+                        <h3>LC300 全功能高配方向盘</h3>
+                        <p>原厂高配总成移植，功能完整匹配，品质无忧</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="section-header">
+            <div class="section-tag">Process</div>
+            <h2 class="section-title">服务流程</h2>
+            <p class="section-desc">简单四步，轻松完成改装</p>
+        </div>
+        <div class="process-steps">
+            <div class="process-step">
+                <div class="step-number">1</div>
+                <h4>咨询预约</h4>
+                <p>电话或微信沟通，确认改装需求与车型适配</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">2</div>
+                <h4>方案确认</h4>
+                <p>提供报价方案，确认材质、颜色、功能等细节</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">3</div>
+                <h4>施工安装</h4>
+                <p>专业技师施工，确保品质与安全</p>
+            </div>
+            <div class="process-step">
+                <div class="step-number">4</div>
+                <h4>交付验收</h4>
+                <p>功能测试，客户验收，售后无忧</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing">
+        <div class="section-header">
+            <div class="section-tag">Price</div>
+            <h2 class="section-title">报价方案</h2>
+            <p class="section-desc">透明定价，物超所值</p>
+        </div>
+        <div class="pricing-grid">
+            <div class="price-card">
+                <div class="price-name">基础升级方案</div>
+                <div class="price-amount">¥2000<span>起</span></div>
+                <p class="price-desc">适合日常驾驶体验提升</p>
+                <ul class="price-features">
+                    <li>原厂高配方向盘</li>
+                    <li>标准安装服务</li>
+                    <li>功能正常匹配</li>
+                    <li>一年质保</li>
+                </ul>
+                <a href="tel:15011731015" class="btn btn-secondary" style="width:100%">立即咨询</a>
+            </div>
+            <div class="price-card featured">
+                <div class="price-name">品质升级方案</div>
+                <div class="price-amount">¥3500<span>起</span></div>
+                <p class="price-desc">推荐方案，品质与性价比兼具</p>
+                <ul class="price-features">
+                    <li>原厂高配方向盘</li>
+                    <li>个性化配色定制</li>
+                    <li>功能完整移植</li>
+                    <li> Alcantara 包覆</li>
+                    <li>两年质保</li>
+                </ul>
+                <a href="tel:15011731015" class="btn btn-primary" style="width:100%">立即咨询</a>
+            </div>
+            <div class="price-card">
+                <div class="price-name">顶配定制方案</div>
+                <div class="price-amount">¥5000<span>起</span></div>
+                <p class="price-desc">全方位定制，极致体验</p>
+                <ul class="price-features">
+                    <li>碳纤维/ Alcantara</li>
+                    <li>全功能定制</li>
+                    <li>原厂品质标准</li>
+                    <li>终身质保</li>
+                </ul>
+                <a href="tel:15011731015" class="btn btn-secondary" style="width:100%">立即咨询</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-header">
+            <div class="section-tag">Contact</div>
+            <h2 class="section-title">联系我们</h2>
+            <p class="section-desc">期待为您服务</p>
+        </div>
+        <div class="contact-content">
+            <div class="contact-info">
+                <h3>MH 汽车方向盘改装</h3>
+                <p>专业、品质、服务 — 让您的爱车与众不同。广州地区支持上门安装，外地可发配件或到店安装。</p>
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div class="contact-text">
+                        <h4>联系电话</h4>
+                        <p>15011731015</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-text">
+                        <h4>服务地区</h4>
+                        <p>广州市（上门安装）</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">🕐</div>
+                    <div class="contact-text">
+                        <h4>营业时间</h4>
+                        <p>周一至周日 9:00 - 20:00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">您的称呼</label>
+                        <input type="text" id="name" name="name" placeholder="请输入您的称呼" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">联系电话</label>
+                        <input type="tel" id="phone" name="phone" placeholder="请输入您的手机号" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="car">车型</label>
+                        <input type="text" id="car" name="car" placeholder="例如：保时捷 Cayenne 2019款">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">改装需求</label>
+                        <textarea id="message" name="message" placeholder="请描述您的改装需求..."></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">提交咨询</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 MH 汽车方向盘改装 | 广州专业定制 | 15011731015</p>
+    </footer>
+
+    <script>
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+
+            // In a real implementation, this would send the data to a server
+            alert('感谢您的咨询！我们会尽快联系您。\n\n您的联系方式：' + data.phone);
+            this.reset();
+        });
+
+        // Image lazy loading
+        document.querySelectorAll('.case-image').forEach(img => {
+            img.loading = 'lazy';
+        });
+
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card, .case-card, .price-card, .process-step').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
